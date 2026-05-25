@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Men's Shoes - SoleMates</title>
+
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Your CSS (must be correct path relative to this file) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Script (cart actions etc.) -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo"><i class="fas fa-shoe-prints"></i> SoleMates</a>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="men.html" class="active">Men</a></li>
+          <li><a href="women.html">Women</a></li>
+          <li><a href="kids.html">Kids</a></li>
+          <li><a href="sports.html">Sports</a></li>
+          <li><a href="accessories.html">Accessories</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-bar">
+          <button><i class="fas fa-search"></i></button>
+        </div>
+
+        <div class="cart-icon" onclick="location.href='cart.html'">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count" id="cart-count">0</span>
+        </div>
+
+        <div class="auth-buttons">
+          <a href="login.html" class="btn btn-primary">Login</a>
+          <a href="register.html" class="btn btn-secondary">Register</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main id="main-content">
+    <div class="page-header">
+      <h1>Men’s Collection</h1>
+      <p>Premium shoes for every occasion</p>
+    </div>
+
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/nike 2.jfif" alt="Nike shoe">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">NIKE Revolution 8 Running Shoes For Men </h3>
+          <p class="product-brand">Nike</p>
+          <p class="product-price">₹3,006</p>
+          <span>Size: 8,9,11,12</span>  <span>(colours : 1)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('NIKE Revolution 8 Running Shoes For Men',3006.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('NIKE Revolution 8 Running Shoes For Men',3006.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/adidas.2.jfif" alt="Adidas shoe">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">ADIDAS SWITCH Running Shoes For Men</h3>
+          <p class="product-brand">Adidas</p>
+          <p class="product-price">₹2,709</p>
+          <span>Size: 8,9,11</span>  <span>(colours : 9)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('ADIDAS SWITCH Running Shoes For Men',2709.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('ADIDAS SWITCH Running Shoes For Men',2709.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/puma2.jfif" alt="Puma shoe">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">PUMA Zarsun Sneakers For Men</h3>
+          <p class="product-brand">Puma</p>
+          <p class="product-price">₹2,304</p>
+          <span>Size: 9,10,12</span>  <span>(colours : 7)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('PUMA Zarsun Sneakers For Men',2304.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('PUMA Zarsun Sneakers For Men',2304.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/redtape2.jfif" alt="Puma Kids Flex">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">Red Tape Pulse - 25 Men’s Lifestyle Casual Shoes</h3>
+          <p class="product-brand">Redtape</p>
+          <p class="product-price">₹1,299</p>
+          <span>Size: 6,7,8,9,10</span>  <span>(colours : 2)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('Red Tape Pulse',1299.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('Red Tape Pulse',1299.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/wooland3.jfif" alt="wooland shoe">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">Woodland Men Outdoor Derby Shoes</h3>
+          <p class="product-brand">woodland</p>
+          <p class="product-price">₹ 3,895</p>
+          <span>Size: 4,5,6,7 </span>   <span>(colours : 1)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('Woodland Men Outdoor Derby Shoes',3895.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('Woodland Men Outdoor Derby Shoes',3895.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/spark2.jfif" alt="Spark shoe">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">SPARX Running shoes for Men SL 244</h3>
+          <p class="product-brand">Sparx</p>
+          <p class="product-price">₹749.50</p>
+          <span>Size: 5,6,7,10 </span>   <span>(colours : 5)</span>     
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('SPARX Running shoes',749.50)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('SPARX Running shoes',749.50)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/skechers2.jfif" alt="skechers shoe">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">Skechers GO WALK ARCH FIT  Sneakers For Men  </h3>
+          <p class="product-brand">Skechers</p>
+          <p class="product-price">₹2,499</p>
+          <span>Size: 6,7,9,12 </span>   <span>(colours : 8)</span> 
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('Skechers GO WALK',2499.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('Skechers GO WALK',2499.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/hrx2.jfif" alt="hrx shoe">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title"> Hrx INTER CEPTOR-3 Running Shoes For Men </h3>
+          <p class="product-brand">Hrx</p>
+          <p class="product-price">₹669</p>
+          <span>Size: 10,11,12 </span>   <span>(colours : 6)</span> 
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart(' Hrx INTER CEPTOR-3',699.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow(' Hrx INTER CEPTOR-3',699.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/mochi2.jpg" alt="mochi shoe">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">MOCHI Lace Up shoes for Men</h3>
+          <p class="product-brand">Mochi</p>
+          <p class="product-price">₹1,824</p>
+          <span>Size: 7,9,10 </span>   <span>(colours : 6)</span> 
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('MOCHI Lace Up ',1824.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('MOCHI Lace Up ',1824.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/hoka2.jfif" alt="hoka shoe">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title"> Hoka M ORA RECOVERY SHOE 2 Shoes For Men  </h3>
+          <p class="product-brand">Hoka</p>
+          <p class="product-price">₹1,500</p>
+          <span>Size: 8,9,11, </span>   <span>(colours : 4)</span> 
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('Hoka M ORA RECOVERY SHOE 2',1500.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('Hoka M ORA RECOVERY SHOE 2',1500.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/bata2.jfif" alt="bata shoe">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">Bata Formal men flexible stitched shoes</h3>
+          <p class="product-brand">Bata</p>
+          <p class="product-price">₹900</p>
+          <span>Size: 8,9,11,12 </span>   <span>(colours : 2)</span> 
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('Bata Formal',900.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('Bata Formal',900.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/woodlan3.jfif" alt="woodland shoe">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">WOODLAND Loafers For Men</h3>
+          <p class="product-brand">Woodland</p>
+          <p class="product-price">₹1,789</p>
+          <span>Size: 9,11,12 </span>   <span>(colours : 2)</span> 
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('WOODLAND Loafers',1789.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('WOODLAND Loafers',1789.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+
+    
+
+
+ <!-- Footer -->
+ <footer>
+  <div class="footer-container">
+      <div class="footer-section">
+          <h3>SoleMates</h3>
+          <p>Your one-stop destination for all your footwear needs. Quality shoes for every occasion.</p>
+          <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-pinterest"></i></a>
+          </div>
+      </div>
+      <div class="footer-section">
+          <h3>Shop</h3>
+          <ul>
+              <li><a href="#" onclick="showPage('mens')">Men's Shoes</a></li>
+              <li><a href="#" onclick="showPage('womens')">Women's Shoes</a></li>
+              <li><a href="#" onclick="showPage('kids')">Kids' Shoes</a></li>
+              <li><a href="#" onclick="showPage('sports')">Sports Shoes</a></li>
+              <li><a href="#" onclick="showPage('accessories')">Accessories</a></li>
+          </ul>
+      </div>
+      <div class="footer-section">
+          <h3>Company</h3>
+          <ul>
+              <li><a href="#" onclick="showPage('about')">About Us</a></li>
+              <li><a href="#" onclick="showPage('contact')">Contact Us</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+          </ul>
+      </div>
+      <div class="footer-section">
+          <h3>Support</h3>
+          <ul>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Shipping & Returns</a></li>
+              <li><a href="#">Size Guide</a></li>
+              <li><a href="#">Track Order</a></li>
+          </ul>
+      </div>
+  </div>
+  <div class="copyright">
+      <p>© 2023 SoleMates. All rights reserved.</p>
+  </div>
+</footer>
+
+
+
+  <script>
+    // small helper to update cart count if you have items in localStorage
+    function updateCartCount() {
+      const c = JSON.parse(localStorage.getItem('cart') || '[]').length;
+      const el = document.getElementById('cart-count');
+      if (el) el.textContent = c;
+    }
+    updateCartCount();
+  </script>
+</body>
+</html>

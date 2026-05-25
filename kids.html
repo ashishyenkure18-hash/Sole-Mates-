@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kids's Shoes - SoleMates</title>
+
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Your CSS (must be correct path relative to this file) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Script (cart actions etc.) -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo"><i class="fas fa-shoe-prints"></i> SoleMates</a>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="men.html">Men</a></li>
+          <li><a href="women.html">Women</a></li>
+          <li><a href="kids.html" class="active">Kids</a></li>
+          <li><a href="sports.html">Sports</a></li>
+          <li><a href="accessories.html">Accessories</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-bar">
+          <button><i class="fas fa-search"></i></button>
+        </div>
+
+        <div class="cart-icon" onclick="location.href='cart.html'">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count" id="cart-count">0</span>
+        </div>
+
+        <div class="auth-buttons">
+          <a href="login.html" class="btn btn-primary">Login</a>
+          <a href="register.html" class="btn btn-secondary">Register</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- Main -->
+  <main id="main-content">
+    <div class="page-header">
+      <h1>Kids’s  Collection</h1>
+      <p>Fun, colorful, and comfy footwear for kids</p>
+    </div>
+
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/kids1.webp" alt="bride shoes">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">Lace Sneakers For Boys & Girls(Green, 10.5-11 YEARS)</h3>
+          <p class="product-brand">Birde </p>
+          <p class="product-price">₹498</p>
+          <span>Size: 3,4,5,6</span>    <span>(colours : 2)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('Lace Sneakers For Boys & Girls',498.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('Lace Sneakers For Boys & Girls',498.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/kids2.webp" alt="BAUCHHAAR shoes">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">Lace Running Shoes For Boys(Blue, 20 - 22 Years)</h3>
+          <p class="product-brand">BAUCHHAAR</p>
+          <p class="product-price">₹400</p>
+          <span>Size: 3,4,6</span>    <span>(colours : 3)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('Lace Running Shoes ',400.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('Lace Running Shoes ',400.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/kids3.webp" alt="asian shoes">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">Lace Sneakers For Boys(White, 10-11 Years)</h3>
+          <p class="product-brand">asian </p>
+          <p class="product-price">₹643</p>
+          <span>Size: 4,5,6,8</span>    <span>(colours : 4)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('Lace Sneakers For Boys',643.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('Lace Sneakers For Boys',643.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/kids 4.webp" alt="Birde shoes">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">Birde Shoes For Boys & Girls(Blue, 7.5-8 YEARS)</h3>
+          <p class="product-brand">Birde</p>
+          <p class="product-price">₹400</p>
+          <span>Size: 4,5,6</span>    <span>(colours : 3)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('Birde Shoes For Boys & Girls',400.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('Birde Shoes For Boys & Girls',400.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/kids 5.webp" alt="Abros Sneakers">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">Velcro Sneakers For Boys & Girls  (Dark Blue, 4.5-Y)</h3>
+          <p class="product-brand">Abros</p>
+          <p class="product-price">₹649</p>
+          <span>Size: 2,3,4,5,6</span>    <span>(colours : 2)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('Velcro Sneakers',649.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('Velcro Sneakers',649.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/kids 6.webp" alt="Birde shoes">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">Birde Shoes 1 For Boys & Girls(Dark Blue, 4.5 YEARS)</h3>
+          <p class="product-brand">Birde</p>
+          <p class="product-price">₹400</p>
+          <span>Size: 3,4,5,7</span>    <span>(colours : 8)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('Birde Shoes1',400.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('Birde Shoes1',400.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/kids 7.webp" alt="asian shoes">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">Lace Running Shoes For Boys(Grey, 10-11 Years)</h3>
+          <p class="product-brand">asian</p>
+          <p class="product-price">₹546</p>
+          <span>Size: 3,4,5,6</span>    <span>(colours : 3)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('Lace Running Shoes',546.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('Lace Running Shoes',546.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/kids 8.webp" alt="World Wear Footwear">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">Lace Running Shoes For Boys(Blue, 9.5-10 YEARS)</h3>
+          <p class="product-brand">World Wear Footwear</p>
+          <p class="product-price">₹326</p>
+          <span>Size: 3,4,5</span>    <span>(colours : 3)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('Lace Running',326.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('Lace Running',326.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/kids 9.webp" alt="santhanakid">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">Velcro Sneakers For Boys & Girls  (Blue, 3-3.5 Years)</h3>
+          <p class="product-brand">Santhanakid</p>
+          <p class="product-price">₹392</p>
+          <span>Size: 2,4,6</span>    <span>(colours : 3)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('Velcro Sneakers',392.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('Velcro Sneakers',392.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/kids 10.webp" alt="Trendmode">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">Lace Sneakers For Boys & Girls(Blue, 6-7)</h3>
+          <p class="product-brand">Trendmode</p>
+          <p class="product-price">₹269</p>
+          <span>Size: 3,4,6</span>    <span>(colours : 4)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('Lace Sneakers',269.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('Lace Sneakers',269.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/kids 11.webp" alt="BERSACHE">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">Lace Running Shoes For Boys(Dark Blue, 10.5-11 Year)</h3>
+          <p class="product-brand">BERSACHE</p>
+          <p class="product-price">₹299</p>
+          <span>Size: 2,3,4,6</span>    <span>(colours : 3)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('BERSACHE',299.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('BERSACHE',299.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="images/kids 12.webp" alt="asian ">
+        </div>
+        <div class="product-info">
+          <h3 class="product-title">Lace Sneakers For Boys(Blue, 8-9 Years)</h3>
+          <p class="product-brand">asian</p>
+          <p class="product-price">₹600</p>
+          <span>Size: 4,5,7</span>    <span>(colours : 3)</span>
+          <div class="product-actions">
+            <button class="btn btn-primary" onclick="addToCart('asian',600.00)">Add to Cart</button>
+            <button class="btn btn-secondary" onclick="buyNow('asian',600.00)">Buy Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+ <!-- Footer -->
+ <footer>
+  <div class="footer-container">
+      <div class="footer-section">
+          <h3>SoleMates</h3>
+          <p>Your one-stop destination for all your footwear needs. Quality shoes for every occasion.</p>
+          <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-pinterest"></i></a>
+          </div>
+      </div>
+      <div class="footer-section">
+          <h3>Shop</h3>
+          <ul>
+              <li><a href="#" onclick="showPage('mens')">Men's Shoes</a></li>
+              <li><a href="#" onclick="showPage('womens')">Women's Shoes</a></li>
+              <li><a href="#" onclick="showPage('kids')">Kids' Shoes</a></li>
+              <li><a href="#" onclick="showPage('sports')">Sports Shoes</a></li>
+              <li><a href="#" onclick="showPage('accessories')">Accessories</a></li>
+          </ul>
+      </div>
+      <div class="footer-section">
+          <h3>Company</h3>
+          <ul>
+              <li><a href="#" onclick="showPage('about')">About Us</a></li>
+              <li><a href="#" onclick="showPage('contact')">Contact Us</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+          </ul>
+      </div>
+      <div class="footer-section">
+          <h3>Support</h3>
+          <ul>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Shipping & Returns</a></li>
+              <li><a href="#">Size Guide</a></li>
+              <li><a href="#">Track Order</a></li>
+          </ul>
+      </div>
+  </div>
+  <div class="copyright">
+      <p>© 2023 SoleMates. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  // small helper to update cart count if you have items in localStorage
+  function updateCartCount() {
+    const c = JSON.parse(localStorage.getItem('cart') || '[]').length;
+    const el = document.getElementById('cart-count');
+    if (el) el.textContent = c;
+  }
+  updateCartCount();
+</script>
+</body>
+</html>

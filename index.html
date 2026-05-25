@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoleMates -Premium Footwear<title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    
+  <!-- Font Awesome (icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Your CSS (must be correct path relative to this file) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Script (cart actions etc.) -->
+  <script src="script.js" defer></script>
+
+
+
+
+
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo" onclick="showPage('home')">
+                <i class="fas fa-shoe-prints"></i>
+                SoleMates
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active" onclick="showPage('home')">Home</a></li>
+                    <li><a href="men.html" onclick="showPage('mens')"> Men</a></li>
+                    <li><a href="women.html" onclick="showPage('womens')">Women</a></li>
+                    <li><a href="kids.html" onclick="showPage('kids')">Kids</a></li>
+                    <li><a href="sports.html" onclick="showPage('sports')">Sports</a></li>
+                    <li><a href="accessories.html" onclick="showPage('accessories')">Accessories</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="search-bar">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                <div class="cart-icon" onclick="location.href='cart.html'">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </div>
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn btn-primary" onclick="showPage('login')">Login</a>
+                    <a href="register.html" class="btn btn-secondary" onclick="showPage('register')">Register</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div id="main-content">
+        <!-- Home Page -->
+        <div id="home" class="page active">
+            <div class="page-header">
+                <h1>Welcome to SoleMates</h1>
+                <p>Your one-stop destination for premium footwear</p>
+            </div>
+            
+            <div style="text-align: center; margin-bottom: 30px;">
+                <h2>Featured Products</h2>
+                <p>Discover our latest collection of stylish shoes</p>
+            </div>
+
+
+            <div class="products-grid">
+                <div class="product-card">
+                  <div class="product-image">
+                    <img src="images/download.jfif" alt="Nike shoe">
+                  </div>
+                  <div class="product-info">
+                    <h3 class="product-title">NIKE Air Force Basketball Shoe</h3>
+                    <p class="product-brand">Nike</p>
+                    <p class="product-price">₹4,295</p>
+                    <span>Size: 7,8,9</span> <span>(colours : 1)</span>
+                    <div class="product-actions">
+                      <button class="btn btn-primary" onclick="addToCart('NIKE Air Force Basketball Shoe',4295.00)">Add to Cart</button>
+                      <button class="btn btn-secondary" onclick="buyNow('NIKE Air Force Basketball Shoe',4295.00)">Buy Now</button>
+                    </div>
+                  </div>
+                </div>
+          
+                <div class="product-card">
+                  <div class="product-image">
+                    <img src="images/redtape1.jfif" alt="Redtape shoe">
+                  </div>
+                  <div class="product-info">
+                    <h3 class="product-title">Redtape  Athleisure Shoes for Men</h3>
+                    <p class="product-brand">Redtape</p>
+                    <p class="product-price">₹2,079</p>
+                    <span>Size: 7,8,9,10</span>  <span>(colours : 2)</span>
+                    <div class="product-actions">
+                      <button class="btn btn-primary" onclick="addToCart('Redtape  Athleisure Shoes for Men',2079.00)">Add to Cart</button>
+                      <button class="btn btn-secondary" onclick="buyNow('Redtape  Athleisure Shoes for Men',2079.00)">Buy Now</button>
+                    </div>
+                  </div>
+                </div>
+          
+                <div class="product-card">
+                  <div class="product-image">
+                    <img src="images/adidas1.jfif" alt="bata shoe">
+                  </div>
+                  <div class="product-info">
+                    <h3 class="product-title">adidas Campus Shoes for men</h3>
+                    <p class="product-brand">Adidas</p>
+                    <p class="product-price">₹1,599</p>
+                    <span>Size: 7,8,9</span>   <span> (colours : 1)</span>
+                    <div class="product-actions">
+                      <button class="btn btn-primary" onclick="addToCart('adidas Campus Shoes for men',1599.00)">Add to Cart</button>
+                      <button class="btn btn-secondary" onclick="buyNow('adidas Campus Shoes for men',1599.00)">Buy Now</button>
+                    </div>
+                  </div>
+                </div>
+          
+                <div class="product-card">
+                  <div class="product-image">
+                    <img src="images/puma 1.jfif" alt="Puma shoe">
+                  </div>
+                  <div class="product-info">
+                    <h3 class="product-title">Puma Carina Slim Perf Sneakers For Men</h3>
+                    <p class="product-brand">Puma</p>
+                    <p class="product-price">₹1,889</p>
+                    <span>Size: 7,8,10</span>    <span>(colours : 7)</span>
+                    <div class="product-actions">
+                      <button class="btn btn-primary" onclick="addToCart('Puma Carina Slim Perf Sneakers For Men',1899.00)">Add to Cart</button>
+                      <button class="btn btn-secondary" onclick="buyNow('Puma Carina Slim Perf Sneakers For Men',1899.00)">Buy Now</button>
+                    </div>
+                  </div>
+                </div>
+          
+          
+                <div class="product-card">
+                  <div class="product-image">
+                    <img src="images/sparx1.webp" alt="spark shoe">
+                  </div>
+                  <div class="product-info">
+                    <h3 class="product-title">Sparx Men Mesh Running Shoes</h3>
+                    <p class="product-brand">Spark</p>
+                    <p class="product-price">₹999</p>
+                    <span>Size: 7,8,9</span>  <span>(colours : 5)</span>
+                    <div class="product-actions">
+                      <button class="btn btn-primary" onclick="addToCart('Puma Kids Flex',999.00)">Add to Cart</button>
+                      <button class="btn btn-secondary" onclick="buyNow('Puma Kids Flex',999.00)">Buy Now</button>
+                    </div>
+                  </div>
+                </div>
+          
+          
+                <div class="product-card">
+                  <div class="product-image">
+                    <img src="images/mochi1.webp" alt="Mochi shoe">
+                  </div>
+                  <div class="product-info">
+                    <h3 class="product-title">Mochi Men black Casual Sneakers</h3>
+                    <p class="product-brand">Mochi</p>
+                    <p class="product-price">₹1,645</p>
+                    <span>Size: 7,8,9,12</span>  <span>(colours : 8)</span>
+                    <div class="product-actions">
+                      <button class="btn btn-primary" onclick="addToCart('Mochi Men black Casual Sneakers',1645.00)">Add to Cart</button>
+                      <button class="btn btn-secondary" onclick="buyNow('Mochi Men black Casual Sneakers',1645.00)">Buy Now</button>
+                    </div>
+                  </div>
+                </div>
+          
+          
+                <div class="product-card">
+                  <div class="product-image">
+                    <img src="images/hrx1.webp" alt="Puma Kids Flex">
+                  </div>
+                  <div class="product-info">
+                    <h3 class="product-title">Hrx Lightweight sports shoes</h3>
+                    <p class="product-brand">Hrx</p>
+                    <p class="product-price">₹1,398</p>
+                    <span>Size: 7,8,9,10,11</span>  <span>(colours : 8)</span>
+                    <div class="product-actions">
+                      <button class="btn btn-primary" onclick="addToCart('Hrx Lightweight sports shoes',1398.00)">Add to Cart</button>
+                      <button class="btn btn-secondary" onclick="buyNow('Hrx Lightweight sports shoes',1398.00)">Buy Now</button>
+                    </div>
+                  </div>
+                </div>
+          
+                <div class="product-card">
+                  <div class="product-image">
+                    <img src="images/new balance1.jpg" alt="New balance shoe">
+                  </div>
+                  <div class="product-info">
+                    <h3 class="product-title">New Balance Mens casual Shoes Sneakers For Men </h3>
+                    <p class="product-brand">New balance shoe</p>
+                    <p class="product-price">₹6,760</p>
+                    <span>Size: ,6,7,9,10</span>  <span>(colours : 1)</span>
+                    <div class="product-actions">
+                      <button class="btn btn-primary" onclick="addToCart('New Balance Mens casual Shoes Sneakers For Men',6,760)">Add to Cart</button>
+                      <button class="btn btn-secondary" onclick="buyNow('New Balance Mens casual Shoes Sneakers For Men',6,760)">Buy Now</button>
+                    </div>
+                  </div>
+                </div>
+          
+                <div class="product-card">
+                  <div class="product-image">
+                    <img src="images/reebok1.jpg" alt="Reebok">
+                  </div>
+                  <div class="product-info">
+                    <h3 class="product-title">Reebok  Running Shoes For Men</h3>
+                    <p class="product-brand">Reebok</p>
+                    <p class="product-price">₹1,120</p>
+                    <span>Size: 8,9,11</span>  <span>(colours  : 9)</span>
+                    <div class="product-actions">
+                      <button class="btn btn-primary" onclick="addToCart('Reebok  Running Shoes For Men',1120.00)">Add to Cart</button>
+                      <button class="btn btn-secondary" onclick="buyNow('Reebok  Running Shoes For Men',1120.00)">Buy Now</button>
+                    </div>
+                  </div>
+                </div>
+          
+          
+                <div class="product-card">
+                  <div class="product-image">
+                    <img src="images/Asics 1.jfif" alt="Asics shoe">
+                  </div>
+                  <div class="product-info">
+                    <h3 class="product-title">Asics GEL-PULSE 15 Running Shoes For Men</h3>
+                    <p class="product-brand">Asics</p>
+                    <p class="product-price">₹4,050</p>
+                    <span>Size: 7,8,9</span>  <span>(colours : 7)</span>
+                    <div class="product-actions">
+                      <button class="btn btn-primary" onclick="addToCart('Asics GEL-PULSE 15 Running Shoes For Men',4050.00)">Add to Cart</button>
+                      <button class="btn btn-secondary" onclick="buyNow('Asics GEL-PULSE 15 Running Shoes For Men',4050.00)">Buy Now</button>
+                    </div>
+                  </div>
+                </div>
+          
+          
+                <div class="product-card">
+                  <div class="product-image">
+                    <img src="images/skechers1.webp" alt="Skecher">
+                  </div>
+                  <div class="product-info">
+                    <h3 class="product-title">Casual Sneakers White Outdoor Shoes For Boys</h3>
+                    <p class="product-brand">Skecher</p>
+                    <p class="product-price">₹3,149</p>
+                    <span>Size: 7,9,12</span>   <span>(colours : 2)</span>
+                    <div class="product-actions">
+                      <button class="btn btn-primary" onclick="addToCart('Casual Sneakers White Outdoor Shoes For Boys',3149)">Add to Cart</button>
+                      <button class="btn btn-secondary" onclick="buyNow('Casual Sneakers White Outdoor Shoes For Boys',3149)">Buy Now</button>
+                    </div>
+                  </div>
+                </div>
+          
+          
+                <div class="product-card">
+                  <div class="product-image">
+                    <img src="images/hoka1.jpg" alt="Hoka shoe">
+                  </div>
+                  <div class="product-info"> 
+                    <h3 class="product-title">Hoka  Shoe 2 Running Shoes For Men</h3>
+                    <p class="product-brand">Hoka</p>
+                    <p class="product-price">₹7,389</p>
+                    <span>Size: 7,8,9,11</span>  <span>(colours : 3)</span>
+                    <div class="product-actions">
+                      <button class="btn btn-primary" onclick="addToCart('Hoka  Shoe 2 Running Shoes For Men',7,349)">Add to Cart</button>
+                      <button class="btn btn-secondary" onclick="buyNow('Hoka  Shoe 2 Running Shoes For Men',7,349)">Buy Now</button>
+                    </div>
+                  </div>
+                </div>
+
+
+                <div class="product-card">
+                    <div class="product-image">
+                      <img src="images/wooland2.jfif" alt="Puma Kids Flex">
+                    </div>
+                    <div class="product-info">
+                      <h3 class="product-title"> WOODLAND Casuals For Men</h3>
+                      <p class="product-brand">Wooland</p>
+                      <p class="product-price">₹1,869</p>
+                      <span>Size: 9,10,14</span>   <span>(colours : 1)</span>
+                      <div class="product-actions">
+                        <button class="btn btn-primary" onclick="addToCart('Puma Kids Flex',1869.00)">Add to Cart</button>
+                        <button class="btn btn-secondary" onclick="buyNow('Puma Kids Flex',1869.00)">Buy Now</button>
+                      </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                      <img src="images/vans1.jfif" alt="Vans shoe">
+                    </div>
+                    <div class="product-info">
+                      <h3 class="product-title">Vans Streetwear Old Skool Sneakers For Men</h3>
+                      <p class="product-brand">Vans</p>
+                      <p class="product-price">₹1,545</p>
+                      <span>Size: 7,9,12,15,</span>   <span>(colours : 3)</span>
+                      <div class="product-actions">
+                        <button class="btn btn-primary" onclick="addToCart('Vans Streetwear Old Skool Sneakers For Men',1545.00)">Add to Cart</button>
+                        <button class="btn btn-secondary" onclick="buyNow('Vans Streetwear Old Skool Sneakers For Men',1545.00)">Buy Now</button>
+                      </div>
+                    </div>
+                  </div>
+
+
+                  <div class="product-card">
+                    <div class="product-image">
+                      <img src="images/jordan 1.jfif" alt="Jordan shoe">
+                    </div>
+                    <div class="product-info">
+                      <h3 class="product-title">Jordan Ankle Boot Sneakers For Men</h3>
+                      <p class="product-brand">Jordan</p>
+                      <p class="product-price">₹14,500</p>
+                      <span>Size: 8,9,12,17</span>   <span>(colours : 5)</span>
+                      <div class="product-actions">
+                        <button class="btn btn-primary" onclick="addToCart('Jordan Ankle Boot Sneakers For Men',14500.00)">Add to Cart</button>
+                        <button class="btn btn-secondary" onclick="buyNow('Jordan Ankle Boot Sneakers For Men',14500.00)">Buy Now</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="product-card">
+                    <div class="product-image">
+                      <img src="images/campus1.jfif" alt="Campus shoe">
+                    </div>
+                    <div class="product-info">
+                      <h3 class="product-title">CAMPUS (N) Running Shoes For Men</h3>
+                      <p class="product-brand">Campus</p>
+                      <p class="product-price">₹1,047</p>
+                      <span>Size: 9,10,11,15</span>    <span>(colours  : 3)</span>
+                      <div class="product-actions">
+                        <button class="btn btn-primary" onclick="addToCart('CAMPUS (N) Running Shoes For Men',59.99)">Add to Cart</button>
+                        <button class="btn btn-secondary" onclick="buyNow('CAMPUS (N) Running Shoes For Men',59.99)">Buy Now</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                
+           
+            <div style="text-align: center; margin: 40px 0;">
+                <h2>Shop by Category</h2>
+                <div style="display: flex; justify-content: center; gap: 20px; margin-top: 20px; flex-wrap: wrap;">
+                    <div style="text-align: center; cursor: pointer;" onclick="showPage('mens')">
+                        <div style="width: 120px; height: 120px; background: var(--primary-color); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto;">
+                            <i class="fas fa-male" style="font-size: 40px; color: white;"></i>
+                        </div>
+                        <p style="margin-top: 10px; font-weight: 500;">Men's Shoes</p>
+                    </div>
+                    
+                    <div style="text-align: center; cursor: pointer;" onclick="showPage('womens')">
+                        <div style="width: 120px; height: 120px; background: var(--secondary-color); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto;">
+                            <i class="fas fa-female" style="font-size: 40px; color: white;"></i>
+                        </div>
+                        <p style="margin-top: 10px; font-weight: 500;">Women's Shoes</p>
+                    </div>
+                    
+                    <div style="text-align: center; cursor: pointer;" onclick="showPage('kids')">
+                        <div style="width: 120px; height: 120px; background: var(--success-color); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto;">
+                            <i class="fas fa-child" style="font-size: 40px; color: white;"></i>
+                        </div>
+                        <p style="margin-top: 10px; font-weight: 500;">Kids' Shoes</p>
+                    </div>
+                    
+                    <div style="text-align: center; cursor: pointer;" onclick="showPage('sports')">
+                        <div style="width: 120px; height: 120px; background: var(--warning-color); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto; color: white;">
+                            <i class="fas fa-running" style="font-size: 40px;"></i>
+                        </div>
+                        <p style="margin-top: 10px; font-weight: 500;">Sports Shoes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>SoleMates</h3>
+                <p>Your one-stop destination for all your footwear needs. Quality shoes for every occasion.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#" onclick="showPage('mens')">Men's Shoes</a></li>
+                    <li><a href="#" onclick="showPage('womens')">Women's Shoes</a></li>
+                    <li><a href="#" onclick="showPage('kids')">Kids' Shoes</a></li>
+                    <li><a href="#" onclick="showPage('sports')">Sports Shoes</a></li>
+                    <li><a href="#" onclick="showPage('accessories')">Accessories</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="#" onclick="showPage('about')">About Us</a></li>
+                    <li><a href="#" onclick="showPage('contact')">Contact Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Track Order</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2023 SoleMates. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // small helper to update cart count if you have items in localStorage
+        function updateCartCount() {
+          const c = JSON.parse(localStorage.getItem('cart') || '[]').length;
+          const el = document.getElementById('cart-count');
+          if (el) el.textContent = c;
+        }
+        updateCartCount();
+      </script>
+    </body>
+    </html>
+    

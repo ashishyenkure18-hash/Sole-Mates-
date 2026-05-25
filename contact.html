@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - SoleMates</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Correct CSS link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="logo"><i class="fas fa-shoe-prints"></i> SoleMates</a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="men.html">Men</a></li>
+          <li><a href="women.html">Women</a></li>
+          <li><a href="kids.html">Kids</a></li>
+          <li><a href="sports.html">Sports</a></li>
+          <li><a href="accessories.html">Accessories</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="search-bar">
+          <button><i class="fas fa-search"></i></button>
+        </div>
+
+        <div class="cart-icon" onclick="location.href='cart.html'">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count" id="cart-count">0</span>
+        </div>
+
+        <div class="auth-buttons">
+          <a href="login.html" class="btn btn-primary">Login</a>
+          <a href="register.html" class="btn btn-secondary">Register</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+
+
+  <!-- Main -->
+  <main id="main-content">
+    <div class="page-header">
+      <h1>Contact Us</h1>
+      <p>We’d love to hear from you</p>
+    </div>
+
+    <div class="form-container">
+      <form>
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Your Email</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Your Message</label>
+          <textarea id="message" placeholder="Write your message" rows="5" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+      </form>
+    </div>
+
+    <section style="max-width: 800px; margin: 40px auto; text-align:center;">
+      <h2>Our Contact Info</h2>
+      <p><i class="fas fa-map-marker-alt"></i> 123 Shoe Street, Fashion City</p>
+      <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+      <p><i class="fas fa-envelope"></i> support@solemates.com</p>
+    </section>
+  </main>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-container">
+      <div class="footer-section">
+          <h3>SoleMates</h3>
+          <p>Your one-stop destination for all your footwear needs. Quality shoes for every occasion.</p>
+          <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-pinterest"></i></a>
+          </div>
+      </div>
+      <div class="footer-section">
+          <h3>Shop</h3>
+          <ul>
+              <li><a href="#" onclick="showPage('mens')">Men's Shoes</a></li>
+              <li><a href="#" onclick="showPage('womens')">Women's Shoes</a></li>
+              <li><a href="#" onclick="showPage('kids')">Kids' Shoes</a></li>
+              <li><a href="#" onclick="showPage('sports')">Sports Shoes</a></li>
+              <li><a href="#" onclick="showPage('accessories')">Accessories</a></li>
+          </ul>
+      </div>
+      <div class="footer-section">
+          <h3>Company</h3>
+          <ul>
+              <li><a href="#" onclick="showPage('about')">About Us</a></li>
+              <li><a href="#" onclick="showPage('contact')">Contact Us</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+          </ul>
+      </div>
+      <div class="footer-section">
+          <h3>Support</h3>
+          <ul>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Shipping & Returns</a></li>
+              <li><a href="#">Size Guide</a></li>
+              <li><a href="#">Track Order</a></li>
+          </ul>
+      </div>
+  </div>
+  <div class="copyright">
+      <p>© 2023 SoleMates. All rights reserved.</p>
+  </div>
+</footer>
+
+
